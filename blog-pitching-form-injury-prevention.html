@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>野球肩・野球肘を防ぐには?正しい投球フォームの作り方 | JIN BASEBALL</title>
+<meta name="description" content="成長期の投球障害(野球肩・野球肘)はなぜ起きる?原因と予防のための投球フォームの基礎、家庭でできるケアを沖縄・西原のJIN BASEBALLが解説します。">
+<link rel="canonical" href="https://jinhunkun.github.io/JIN-BASEBALL/blog-pitching-form-injury-prevention.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#05070F;
+  --surface:#080D1A;
+  --card:#0D1424;
+  --red:#C9A84C;
+  --red2:#E2BF6A;
+  --line:rgba(201,168,76,.12);
+  --muted:#445577;
+  --soft:#8899bb;
+  --text:#dce4f0;
+}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font-family:'Noto Sans JP',sans-serif;line-height:1.75;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:rgba(5,7,15,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.14em;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.logo-dot{width:8px;height:8px;background:var(--red);border-radius:50%;margin-top:2px;flex-shrink:0}
+.nav-links{display:flex;gap:1.8rem;list-style:none;align-items:center}
+.nav-links a{color:var(--muted);font-size:.78rem;font-weight:500;letter-spacing:.1em;text-decoration:none;transition:color .2s;text-transform:uppercase}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{background:var(--red)!important;color:#fff!important;padding:.4rem 1.1rem;border-radius:3px;font-weight:700!important}
+.nav-cta:hover{background:var(--red2)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:24px;height:1.5px;background:var(--text);display:block}
+
+/* ARTICLE HERO */
+.art-hero{padding:150px 6% 60px;background:var(--surface);border-bottom:1px solid var(--line)}
+.art-hero-inner{max-width:760px;margin:0 auto}
+.breadcrumb{font-size:.7rem;color:var(--muted);letter-spacing:.05em;margin-bottom:1.4rem}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.breadcrumb a:hover{color:var(--red)}
+.art-eyebrow{font-size:.65rem;font-weight:700;letter-spacing:.24em;color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:.6rem;margin-bottom:1rem}
+.art-eyebrow::after{content:'';flex:0 0 24px;height:1px;background:var(--red)}
+.art-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:.04em;line-height:1.15;color:#fff;margin-bottom:1.2rem}
+.art-meta{font-size:.75rem;color:var(--muted);display:flex;gap:1.2rem;flex-wrap:wrap}
+
+/* ARTICLE BODY */
+.art-body{background:var(--ink);padding:70px 6% 40px}
+.art-body-inner{max-width:760px;margin:0 auto;font-size:.95rem;color:var(--soft);font-weight:300}
+.art-body-inner h2{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;letter-spacing:.04em;color:#fff;margin:2.6rem 0 1rem;padding-top:.4rem}
+.art-body-inner h2 span{color:var(--red)}
+.art-body-inner h3{font-size:1.05rem;font-weight:700;color:var(--text);margin:1.8rem 0 .8rem;letter-spacing:.03em}
+.art-body-inner p{margin-bottom:1.4rem;line-height:2.1}
+.art-body-inner ul,.art-body-inner ol{margin:0 0 1.4rem 1.2rem}
+.art-body-inner li{margin-bottom:.6rem;line-height:1.9}
+.art-body-inner strong{color:var(--text);font-weight:700}
+.art-lead{font-size:1.02rem;color:var(--text);font-weight:400;line-height:2.1;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--line)}
+.callout{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:4px;padding:1.4rem 1.6rem;margin:1.8rem 0;font-size:.88rem}
+.callout h4{font-size:.7rem;font-weight:700;letter-spacing:.14em;color:var(--red);text-transform:uppercase;margin-bottom:.6rem}
+.callout p{margin-bottom:0;color:var(--soft)}
+.step-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.6rem 1.8rem;margin-bottom:1rem}
+.step-card .step-num{font-family:'Bebas Neue',sans-serif;font-size:.75rem;letter-spacing:.14em;color:var(--red);margin-bottom:.4rem;text-transform:uppercase}
+.step-card h3{margin-top:0}
+.step-card p{margin-bottom:0}
+
+/* CTA */
+.art-cta{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2.4rem 2rem;text-align:center;margin:3rem 0 1rem}
+.art-cta h3{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:.05em;color:#fff;margin-bottom:.6rem}
+.art-cta p{color:var(--soft);font-size:.85rem;margin-bottom:1.6rem}
+.btn-r{background:var(--red);color:#fff;padding:.8rem 1.8rem;border-radius:3px;font-weight:700;font-size:.88rem;letter-spacing:.08em;text-decoration:none;display:inline-block;transition:background .2s,transform .15s;border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
+.btn-r:hover{background:var(--red2);transform:translateY(-2px)}
+
+/* RELATED */
+.related{padding:20px 6% 90px;background:var(--ink)}
+.related-inner{max-width:760px;margin:0 auto}
+.related h4{font-size:.65rem;font-weight:700;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:1rem}
+.related-list{list-style:none}
+.related-list li{border-bottom:1px solid var(--line)}
+.related-list a{display:block;padding:1rem 0;color:var(--text);text-decoration:none;font-size:.9rem;transition:color .2s}
+.related-list a:hover{color:var(--red)}
+
+/* FOOTER */
+footer{background:#03050E;padding:48px 6% 24px;border-top:1px solid var(--line)}
+.ft-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid var(--line);margin-bottom:1.5rem}
+.ft-logo{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.12em;margin-bottom:.8rem}
+.ft-logo span{color:var(--red)}
+.ft-tagline{font-size:.78rem;color:var(--muted);line-height:1.9}
+.ft-col h4{font-size:.65rem;font-weight:700;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:1rem}
+.ft-col ul{list-style:none}
+.ft-col ul li{margin-bottom:.5rem}
+.ft-col ul li a{font-size:.8rem;color:var(--muted);text-decoration:none;transition:color .2s}
+.ft-col ul li a:hover{color:var(--text)}
+.ft-copy{text-align:center;font-size:.7rem;color:var(--muted);max-width:1160px;margin:0 auto}
+
+@media(max-width:900px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .nav-links.open{display:flex;flex-direction:column;position:fixed;top:60px;left:0;right:0;background:rgba(5,7,15,.97);padding:1.5rem 6%;border-bottom:1px solid var(--line);gap:1.2rem}
+  .ft-inner{grid-template-columns:1fr;gap:2rem}
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">
+    <div class="logo-dot"></div>
+    JIN BASEBALL
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#academy">Academy</a></li>
+    <li><a href="index.html#story">Coach</a></li>
+    <li><a href="index.html#faq">FAQ</a></li>
+    <li><a href="index.html#access">Access</a></li>
+    <li><a href="https://lin.ee/UuAEwkm" target="_blank" class="nav-cta">公式LINE</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<section class="art-hero">
+  <div class="art-hero-inner">
+    <div class="breadcrumb"><a href="index.html">TOP</a> / <a href="index.html#blog">コラム</a> / 野球肩・野球肘の予防</div>
+    <div class="art-eyebrow">Injury Prevention</div>
+    <h1 class="art-title">野球肩・野球肘を防ぐには?<br>少年野球選手の正しい投球フォームの作り方</h1>
+    <div class="art-meta">
+      <span>📍 沖縄県西原町</span>
+      <span>🏷️ 投球障害・フォーム改善</span>
+    </div>
+  </div>
+</section>
+
+<section class="art-body">
+  <div class="art-body-inner">
+
+    <p class="art-lead">
+      「うちの子、最近投げるときに肘や肩が痛いと言う」——少年野球の現場でよく聞かれる悩みです。
+      成長期の投球障害は、フォームの崩れや投球数の管理不足など、いくつかの原因が重なって起こることがほとんど。
+      この記事では、野球肩・野球肘が起こる仕組みと、家庭や練習で意識できる予防のポイントを整理します。
+    </p>
+
+    <h2>野球肩・野球肘とは<span>何か</span></h2>
+    <p>
+      「野球肩」「野球肘」は特定の病名というより、投球動作の繰り返しによって肩や肘周辺に負担が蓄積し、
+      痛みや可動域の制限が出ている状態の総称として使われることが多い言葉です。
+      成長期の子どもは骨や軟骨がまだ発達段階にあるため、大人よりも投球によるストレスの影響を受けやすいと言われています。
+    </p>
+    <div class="callout">
+      <h4>注意</h4>
+      <p>
+        痛みが出ている場合、自己判断でのストレッチやトレーニングは避け、
+        できるだけ早い段階で整形外科など専門機関の受診を検討してください。
+        本記事はあくまで予防的な知識の共有を目的としています。
+      </p>
+    </div>
+
+    <h2>投球障害が起こる<span>主な要因</span></h2>
+    <ul>
+      <li><strong>投球数・登板頻度の管理不足</strong>:休養日を挟まずに投げ続けることで、関節や靭帯の回復が追いつかなくなる</li>
+      <li><strong>フォームの崩れ</strong>:下半身や体幹を使わず、腕や肩だけで投げる「腕投げ」になっていると、肘・肩に負担が集中しやすい</li>
+      <li><strong>柔軟性・可動域の不足</strong>:股関節や肩甲骨まわりが硬いと、フォームの崩れにつながりやすい</li>
+      <li><strong>体力に見合わない負荷</strong>:筋力や体幹が育っていない段階での過度な投げ込み</li>
+    </ul>
+
+    <h2>正しい投球フォームの<span>基本ポイント</span></h2>
+
+    <div class="step-card">
+      <div class="step-num">Point 01</div>
+      <h3>下半身から力を伝える</h3>
+      <p>
+        踏み出した足で地面をしっかり捉え、下半身で生み出した力を体幹、そして腕へと順番に伝えていくのが理想的な投球動作です。
+        腕の力だけに頼らないフォームは、肩・肘への負担を分散させることにつながります。
+      </p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-num">Point 02</div>
+      <h3>体の開きを我慢する</h3>
+      <p>
+        肩や骨盤が早期に投球方向へ開いてしまうと、腕が体に置いていかれる形になり、肘への負担が増えやすくなります。
+        軸足に体重を残しながら、タイミングよく回転する感覚を身につけることが大切です。
+      </p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-num">Point 03</div>
+      <h3>リリースポイントを安定させる</h3>
+      <p>
+        毎回同じタイミング・同じ位置でボールを離せるようになると、フォーム全体の再現性が高まり、
+        特定の関節に負担が集中しにくくなります。
+      </p>
+    </div>
+
+    <h2>家庭・チームでできる<span>予防の工夫</span></h2>
+    <p>
+      日本の少年野球団体の多くは、成長期の選手を対象にした投球数のガイドラインを設けています。
+      練習・試合を通じた投球数を記録し、休養日を計画的に設けることが基本の対策です。
+      また、練習前後の肩甲骨・股関節まわりのストレッチや、投球後のアイシングも取り入れやすい習慣のひとつです。
+    </p>
+
+    <h2>JIN BASEBALLの<span>取り組み</span></h2>
+    <p>
+      JIN BASEBALLでは、動画を使った投球フォームの分析や、パーソナルセッションでの体の使い方の指導を通じて、
+      「痛みが出てから治す」のではなく「痛みが出にくいフォームをつくる」ことを大切にしています。
+      投打の動作改善専門施設として、小学生からプロまで幅広い選手のサポートを行っています。
+    </p>
+
+    <div class="art-cta">
+      <h3>フォームを一度見てもらいたい方へ</h3>
+      <p>投球フォームのチェック・パーソナルセッションについて、公式LINEからお気軽にご相談ください。</p>
+      <a href="https://lin.ee/UuAEwkm" target="_blank" class="btn-r">公式LINEで相談する</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="related">
+  <div class="related-inner">
+    <h4>関連記事</h4>
+    <ul class="related-list">
+      <li><a href="blog-batting-swing-speed-training.html">バッティングのスイングスピードを上げる自宅トレーニング3選</a></li>
+      <li><a href="blog-nishihara-okinawa-baseball-school.html">沖縄・西原で少年野球教室を探すなら?JIN BASEBALL ACADEMYの特徴</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-inner">
+    <div>
+      <div class="ft-logo">JIN <span>BASEBALL</span></div>
+      <p class="ft-tagline">
+        野球選手の溜まり場<br>
+        自らの限界を超えていく場所<br>
+        いざ「頂点へ」<br><br>
+        沖縄県西原町・糸満市
+      </p>
+    </div>
+    <div class="ft-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="index.html#services">サービス一覧</a></li>
+        <li><a href="index.html#academy">Academy</a></li>
+        <li><a href="index.html#story">コーチ紹介</a></li>
+        <li><a href="index.html#faq">よくある質問</a></li>
+        <li><a href="index.html#access">アクセス</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:090-6861-1735">📞 090-6861-1735</a></li>
+        <li><a href="https://lin.ee/pNQ6KZv" target="_blank">💬 公式LINE(Academy)</a></li>
+        <li><a href="https://lin.ee/wl2FIBl" target="_blank">💬 公式LINE(Performance Lab)</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="ft-copy">© 2023 JIN BASEBALL. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+document.querySelectorAll('#navLinks a').forEach(a=>{
+  a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open'));
+});
+</script>
+</body>
+</html>
